@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Cache and system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.DS_Store
+.git/
+.gitignore
+
+# MLflow and data artifacts
+mlruns/
+*.pkl
+*.csv
+*.json
+*.xlsx
+
+# Frontend build caches (if any)
+node_modules/
+frontend/__pycache__/

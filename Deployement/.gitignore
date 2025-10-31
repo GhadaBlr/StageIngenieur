@@ -1,0 +1,10 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.pkl
+.env
+venv/
+.envrc
+*.sqlite3
+mlruns/
